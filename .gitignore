@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.zip
+*.pt
+*.pth
+*.npz
+*.npy
+*.log
+experiments/lib/
+experiments/weights/
+experiments/LED/
+experiments/Diffusion-Planner/
+experiments/apollo/
+experiments/MoFlow/*
+!experiments/MoFlow/LICENSE

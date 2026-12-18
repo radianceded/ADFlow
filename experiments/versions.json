@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-18",
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU 8 GB",
+  "driver": "621.01",
+  "cuda": "12.1",
+  "MUSA": "not available locally",
+  "val14_closed_loop": "not run",
+  "CyberRT": "not started",
+  "repos": {
+    "LED": [
+      "MediaBrain-SJTU/LED",
+      "aae048a85292a24c2218de5fe9b4d20d3542bf04"
+    ],
+    "MoFlow": [
+      "DSL-Lab/MoFlow",
+      "f1b89b0e80ce95646214923e271e3c280d305cfa"
+    ],
+    "Diffusion-Planner": [
+      "ZhengYinan-AIR/Diffusion-Planner",
+      "a3a621f0b724c5fa6447f7a2fbaf9e0387bd35df"
+    ]
+  },
+  "apollo": "ApolloAuto/apollo v9.0.0",
+  "nuplan": "nuplan-devkit-v1.2",
+  "upstream_models": {
+    "fyxfelixfu/moflow": "07dfd65a0bae6122cd5eb97e82f107fceff8cdc2",
+    "ZhengYinan2001/Diffusion-Planner": "ae5baf1c57229c53f6309332df960ae27d35333f"
+  },
+  "dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.15.2",
+    "torch": "2.4.1+cu121",
+    "torchvision": "0.19.1+cu121",
+    "matplotlib": "3.8.3",
+    "psutil": "7.2.2",
+    "pyyaml": "6.0.2",
+    "easydict": "1.13",
+    "einops": "0.8.1",
+    "tqdm": "4.66.2",
+    "requests": "2.32.5"
+  },
+  "local_lib": {
+    "addict": "2.4.0",
+    "clarabel": "0.11.1",
+    "cvxpy": "1.6.5",
+    "glob2": "0.7",
+    "grpcio-tools": "1.62.3",
+    "mmengine": "0.10.7",
+    "osqp": "1.0.4",
+    "protobuf": "4.25.8",
+    "regex": "2026.12.10",
+    "scs": "3.3.2",
+    "termcolor": "3.4.0",
+    "timm": "1.0.10",
+    "yapf": "0.43.0"
+  }
+}

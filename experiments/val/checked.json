@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-18T00:10:15.976184",
+  "test": "synthetic tensor interface only",
+  "device": "cpu",
+  "weights_matched": 276,
+  "param_count": 6042628,
+  "shape": [
+    1,
+    11,
+    80,
+    4
+  ],
+  "finite": true,
+  "scenario_types": [
+    "starting_left_turn",
+    "starting_right_turn",
+    "starting_straight_traffic_light_intersection_traversal",
+    "stopping_with_lead",
+    "high_lateral_acceleration",
+    "high_magnitude_speed",
+    "low_magnitude_speed",
+    "traversing_pickup_dropoff",
+    "waiting_for_pedestrian_to_cross",
+    "behind_long_vehicle",
+    "stationary_in_traffic",
+    "near_multiple_vehicles",
+    "changing_lane",
+    "following_lane_with_lead"
+  ],
+  "candidate_tokens": 1118,
+  "split_sha256": "1a3d3ce13a3f52b2079115057bb5932146ba130a20bdc56a8415b8c97fd4e7d8",
+  "data_root_configured": false,
+  "maps_root_configured": false,
+  "NR": {
+    "executed": false,
+    "valid": null,
+    "score": null
+  },
+  "R": {
+    "executed": false,
+    "valid": null,
+    "score": null
+  }
+}
